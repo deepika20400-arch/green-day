@@ -2,13 +2,13 @@
 
 An invoice that folds itself into paper animals.
 
-<a href="https://saravana.dznrfolio.in/demos/green-day/"><img src="https://saravana.dznrfolio.in/github-profile/green-day.gif" alt="Green Day" width="100%"></a>
+<a href="https://saravana.dznrfolio.in/demos/green-day/"><img src="https://saravana.dznrfolio.in/github-profile/green-day.gif?v=2" alt="Green Day" width="100%"></a>
 
 **[Try the live demo →](https://saravana.dznrfolio.in/demos/green-day/)**
 
 ## Why it exists
 
-Going paperless is easy to agree with and hard to feel. Green Day takes the invoice, the most ordinary piece of paper in a business, and gives it somewhere better to go. A campaign page for Zoho ERP that people want to play with, then pass on.
+Going paperless is easy to agree with and hard to feel. Green Day takes the invoice, the most ordinary piece of paper in a business, and gives it somewhere better to go. A campaign page that people want to play with, then pass on.
 
 ## What it does
 
